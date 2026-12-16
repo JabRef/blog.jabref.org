@@ -83,12 +83,13 @@ For exporting, we now have the options to support publication lists as Markdown 
 - Check consistency across entries, optionally focusing on references cited in a LaTeX `.aux` file and fields used by a `.bst` style.
 - Improved integrity checks and more control over journal abbreviation lists help keep libraries tidy.
 
-### Upgrading from 5.15: Shared Database and Configuration Changes
+## Breaking Changes
+To upgrade from 5.15 to 6.0 is possible and recommended. To rule out any unexpected surprises, please create a backup of your library file and your preferences, before you do so. A subset of users might be affected by the following changes:
 
-- Shared SQL libraries now require PostgreSQL; support for MySQL, MariaDB, and Oracle has been removed.
-- Custom citation-key and file-name patterns use simplified escaping rules, and some command-line options have been renamed or removed; see the [changelog](https://github.com/JabRef/jabref/blob/main/CHANGELOG.md) when updating custom configurations and scripts.
-- Search groups use an updated query syntax; JabRef offers to convert existing groups when opening older libraries.
-- Passwords are now stored in a more secure way and use the System's keychain/keyring when available. Existing passwords are automatically migrated.
+- **Shared Database:** shared SQL libraries now require PostgreSQL; support for MySQL, MariaDB, and Oracle has been removed.
+- **Custom citation-key and file-name patterns** use simplified escaping rules, and some command-line options have been renamed or removed; see the [changelog](https://github.com/JabRef/jabref/blob/main/CHANGELOG.md) when updating custom configurations and scripts.
+- **Search groups** use an updated query syntax, which is equivalent to the v6 version of [searching within the library](https://docs.jabref.org/finding-sorting-and-cleaning-entries/search); JabRef offers to convert existing groups when opening older libraries.
+- **Passwords** are now stored in a more secure way and use the System's keychain/keyring when available. Existing passwords are automatically migrated. At the present time, users on a Debian based system might have to manually install a keychain or keyring.
 
 ## Special Thanks
 
