@@ -22,11 +22,17 @@ We are thankful to the community providing and maintaining these libraries.
 The first thing you will notice if you start JabRef 6.0 is the new Welcome tab! 
 The welcome tab was a GSoC project in 2025 and offers an introduction and a walkthrough to explore some of JabRef's features as well as quick access to specific preferences.
 
+![JabRef welcome tab](../img/welcome-tab.png)
+
 Another thing you will notice is the redesigned Entry Editor and Themes. You can now choose from a variety of themes and customize the appearance of JabRef to your liking, including dark and light modes.
 In the preferences you will also find a new switch for taller or compact rows in the maintable.
 Our new theme systems makes it now even easier to create a brand-new theme without deep JavaFX or CSS knowledge.
 
+![Theme selection in JabRef preferences](../img/themeSelectionJabRef60Beta.png)
+
 The entry editor has been redesigned to provide a more intuitive and user-friendly experience. You can now easily add, edit, and delete entries, as well as manage associated files and identifiers.
+
+![The redesigned entry editor's Main tab in JabRef](../img/mainTableTheme.png)
 
 ### Faster Search and Smoother Work with Large Libraries
 
@@ -40,16 +46,22 @@ The biggest new feature is the support for CSL styles, including custom styles, 
 Additionally, JabRef now allows working with Zotero-compatible citations and importing cited entries from documents without the need to reinsert citations.
 These changes are the result of two GsOC projects.
 
+![Selecting a citation style in LibreOffice](../img/style.gif)
+
 ### AI Chat and Summaries for Linked PDFs
 
 Since JabRef 6.0's alpha versions you can already use the new AI features as well: JabRef allows you to chat with your papers and generate summaries from linked PDFs.
 You can choose an online AI provider or run models locally with Ollama or GPT4All.
+
+![AI chat with a linked paper](../img/AiChat.png)
 
 ### OCR and Improved PDF Import
 
 As a researcher you sometimes might encounter PDFs that are scanned or otherwise not fully searchable. 
 JabRef can help you extract text from these PDFs using external OCR tools and make it available for full-text search.
 The OCR feature was also developed as part of a GSoC project.
+
+![Performing OCR on a PDF](../img/performing-ocr.gif)
 If you import a PDF, the new metadata extraction for ISBN, DOI, and other identifiers improves the chances of turning PDFs into bibliographic entries.
 
 ### Citation Relations and Literature Discovery
@@ -58,16 +70,22 @@ Some of you might know the Mr. Dlib Search tab in the entry editor for recommend
 The redesigned Citations tab now supports OpenAlex and OpenCitations, allowing you to explore cited and citing works of a paper. 
 Before importing, you can now also review and edit discovered entries before adding them to your library.
 
+![Reviewing an entry before adding it](../img/reviewEntry.png)
+
 ### Systematic Literature Reviews and New Fetcher
 
 During this summer two students improved the JabRef experience for systematic literature reviews.
 You can now use catalog-specific native queries in systematic literature reviews, for example some Medline/Pubmed only supported query format.
+
+![Setting a catalog-specific query for a systematic literature review](../img/SLRDialog.png)
 Over the years we also added new fetchers, such as OpenAlex, Europe PMC, BASE, the German National Bibliography, and BibSonomy.
 Despite these OpenAccess features, we added support for providing an API key for a fetcher.
 
 ### Git Collaboration and PostgreSQL Shared Libraries
 
-The new built-in Git workflows offer semantic diffs, commit-and-push, and automatic Git actions for collaboration. 
+The new built-in Git workflows offer semantic diffs, commit-and-push, and automatic Git actions for collaboration.
+
+![Git commit dialog in JabRef](../img/git-commit-dialog.png) 
 In terms of collaboration, we also improved the PostgreSQL shared-library synchronization and added a revamped handling and storing of database connections.
 Due to technical limitations, we removed support for Oracle and MySQL shared databases.
 
@@ -87,6 +105,8 @@ For exporting, we now have the options to support publication lists as Markdown 
 
 - Check consistency across entries, optionally focusing on references cited in a LaTeX `.aux` file and fields used by a `.bst` style.
 - Improved integrity checks and more control over journal abbreviation lists help keep libraries tidy.
+
+![Bibliography consistency check results](../img/consistencycheck_results.png)
 
 ## Breaking Changes
 
