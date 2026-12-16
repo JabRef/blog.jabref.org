@@ -4,9 +4,7 @@ tags: [release]
 date: 2026-12-15
 ---
 
-Happy Holiday from the JabRef team! We have an early Christmas present for you: JabRef 6.0!
-After more than two years of development, we are proud to announce the release of JabRef 6.0.
-Blood, sweat, and tears went into this release to make JabRef a better tool and to provide you with a more stable and enjoyable experience.
+Happy holiday from the JabRef team! We have an early Christmas present for you: JabRef 6.0! After more than two years of development, we are very proud to finally announce this release. Blood, sweat and tears were shed to make JabRef a better tool and to provide you with a more stable and enjoyable experience.
 
 ## Release Highlights
 
