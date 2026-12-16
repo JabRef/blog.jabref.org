@@ -6,13 +6,9 @@ date: 2026-12-15
 
 Happy holiday from the JabRef team! We have an early Christmas present for you: JabRef 6.0! 
 
-After more than two years of development, we are very proud to finally announce this release. 
-Blood, sweat and tears were shed to make JabRef a better tool and to provide you with a more stable and enjoyable experience.
+After more than two years of development, we are very proud to finally announce this release, which is a very special one to us. Blood, sweat and tears were shed to make JabRef a vastly better tool and to provide you with a more enjoyable experience.
 
-You may ask: What took so long for this release? We wanted to be sure that this release is a stable and enjoyable experience for all JabRef users.
-The JabRef team did not only spend their time on coding but also on mentoring and supporting contributors in their GSoC projects.
-We strongly believe in the power of open-source collaboration and community involvement and are therefore happy to be able to teach software engineering practices to contributors in a real-world open source project.
-Despite the teaching, the JabRef team encountered bugs, reported them and even fixed some of them in third party libraries, including the UI framework JavaFX. This is also part of our development process, and we are grateful for the contributions of the community providing these libraries.
+You may ask: What took so long this time? The answer is simple: we changed a lot under the hood and wanted to make sure that there is stability in all JabRef subsystems before the release. The JabRef team did not only spend their time with coding but also on mentoring and supporting contributors in their GSoC projects. We strongly believe in the power of open-source collaboration and community involvement and are therefore happy to be able to teach software engineering practices to newcomers in a real-world open source project. Beyond the teaching, as usual, the JabRef team added features, encountered bugs, fixed them and some of them even in third party libraries. A notable mention is the UI framework JavaFX. This is also part of our development process, and we are grateful for the contributions of the community providing these libraries.
 
 ## Release Highlights
 
