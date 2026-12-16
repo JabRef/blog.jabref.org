@@ -87,6 +87,9 @@ The new built-in Git workflows offer semantic diffs, commit-and-push, and automa
 
 ![Git commit dialog in JabRef](../img/git-commit-dialog.png) 
 In terms of collaboration, we also improved the PostgreSQL shared-library synchronization and added a revamped handling and storing of database connections.
+
+![Connecting to a PostgreSQL shared database in JabRef](../img/shareddb.png)
+
 Due to technical limitations, we removed support for Oracle and MySQL shared databases.
 
 ### JabKit: Bibliography Tools for the Command Line
