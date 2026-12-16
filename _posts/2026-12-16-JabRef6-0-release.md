@@ -12,6 +12,7 @@ Blood, sweat and tears were shed to make JabRef a better tool and to provide you
 You may ask: What took so long for this release? We wanted to be sure that this release is a stable and enjoyable experience for all JabRef users.
 The JabRef team did not only spend their time on coding but also on mentoring and supporting contributors in their GSoC projects.
 We strongly believe in the power of open-source collaboration and community involvement and are therefore happy to be able to teach software engineering practices to contributors in a real-world open source project.
+Despite the teaching, the JabRef team encountered bugs, reported them and even fixed some of them in third party libraries, including the UI framework JavaFX. This is also part of our development process, and we are grateful for the contributions of the community providing these libraries.
 
 ## Release Highlights
 
@@ -56,27 +57,30 @@ Some of you might know the Mr. Dlib Search tab in the entry editor for recommend
 The redesigned Citations tab now supports OpenAlex and OpenCitations, allowing you to explore cited and citing works of a paper. 
 Before importing, you can now also review and edit discovered entries before adding them to your library.
 
-### Systematic Literature Reviews and New Search Sources
+### Systematic Literature Reviews and New Fetcher
 
-
-
-- Use catalog-specific native queries in systematic literature reviews.
-- New search sources include OpenAlex, Europe PMC, BASE, the German National Bibliography, and BibSonomy.
+During this summer two students improved the JabRef experience for systematic literature reviews.
+You can now use catalog-specific native queries in systematic literature reviews, for example some Medline/Pubmed only supported query format.
+Over the years we also added new fetchers, such as OpenAlex, Europe PMC, BASE, the German National Bibliography, and BibSonomy.
+Despite these OpenAccess features, we added support for providing an API key for a fetcher.
 
 ### Git Collaboration and PostgreSQL Shared Libraries
 
-- Built-in Git workflows offer semantic diffs, commit-and-push, and automatic Git actions.
-- Improved PostgreSQL shared-library synchronization and saved database connections simplify collaboration.
+The new built-in Git workflows offer semantic diffs, commit-and-push, and automatic Git actions for collaboration. 
+In terms of collaboration, we also improved the PostgreSQL shared-library synchronization and added a revamped handling and storing of database connections.
+Due to technical limitations, we removed support for Oracle and MySQL shared databases.
 
 ### JabKit: Bibliography Tools for the Command Line
 
-- Convert bibliographies, retrieve BibTeX from DOIs, and extract references from PDFs without opening the GUI.
-- Run integrity and consistency checks in scripts or GitHub Actions, and merge `.bib` files with a semantic Git merge driver.
+You do not want to use JabRef's UI and are more a console person? Or want to use JabRef in your AI workflows? JabKit has you covered!
+Easily convert bibliographies, retrieve BibTeX from DOIs, and extract references from PDFs without opening the GUI.
+You can now also use features like integrity and consistency checks in scripts or GitHub Actions, and merge `.bib` files with a semantic Git merge driver.
 
 ### New Import and Export Options, Including Typst's Hayagriva
 
-- Import and export Hayagriva YAML bibliographies for Typst, and exchange libraries with CiteDrive.
-- Export publication lists as Markdown or export all entry fields to CSV.
+Typst is the new kid on the block, and JabRef  supports importing and exporting bibliographies in Typst's Hayagriva YAML format
+Thanks to the partnership with CiteDrive, JabRef now provides import and export of your references from and to CiteDrive.
+For exporting, we now have the options to support publication lists as Markdown or export all entry fields to CSV.
 
 ### Bibliography Consistency Checks and Data Quality
 
@@ -87,6 +91,8 @@ Before importing, you can now also review and edit discovered entries before add
 
 - Shared SQL libraries now require PostgreSQL; support for MySQL, MariaDB, and Oracle has been removed.
 - Custom citation-key and file-name patterns use simplified escaping rules, and some command-line options have been renamed or removed; see the [changelog](https://github.com/JabRef/jabref/blob/main/CHANGELOG.md) when updating custom configurations and scripts.
+- Search groups use an updated query syntax; JabRef offers to convert existing groups when opening older libraries.
+- Passwords are now stored in a more secure way and use the System's keychain/keyring when available. Existing passwords are automatically migrated.
 
 ## Special Thanks
 
@@ -100,4 +106,4 @@ TODO: Generate the contributor
 
 ## Download
 
-Download [6.0-beta2 from GitHub](https://github.com/JabRef/jabref/releases/tag/v6.0-beta.2). 
+Download [6.0 from GitHub](https://github.com/JabRef/jabref/releases/tag/v6.0). 
