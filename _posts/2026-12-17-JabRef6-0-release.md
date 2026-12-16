@@ -1,7 +1,7 @@
 ---
 title: ❄️🎄 JabRef 6.0 Release 🎄❄️
 tags: [release]
-date: 2026-12-15
+date: 2026-12-17
 ---
 
 Happy holiday from the JabRef team! We have an early Christmas present for you: JabRef 6.0! 
