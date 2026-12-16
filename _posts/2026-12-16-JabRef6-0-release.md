@@ -19,7 +19,7 @@ Despite the teaching, the JabRef team encountered bugs, reported them and even f
 ### Redesigned Entry Editor, Welcome Tab, and Themes
 
 The first thing you will notice if you start JabRef 6.0 is the new Welcome tab! 
-The welcome was a GSoC project in 2025 and offers an introduction and a walkthrough to explore some of JabRef's features as well as quick access to specific preferences.
+The welcome tab was a GSoC project in 2025 and offers an introduction and a walkthrough to explore some of JabRef's features as well as quick access to specific preferences.
 
 Another thing you will notice is the redesigned Entry Editor and Themes. You can now choose from a variety of themes and customize the appearance of JabRef to your liking, including dark and light modes.
 In the preferences you will also find a new switch for taller or compact rows in the maintable.
