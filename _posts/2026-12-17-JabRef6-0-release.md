@@ -154,7 +154,7 @@ A subset of users might be affected by the following changes:
 
 We want to thank all the users who are constantly testing the latest snapshots and providing feedback!
 Furthermore, we would like to thank our [donators](https://donations.jabref.org) and JabRef e.V. members who made it possible for many JabRef developers to attend JabCon and to support our work.
-In case you like to donate money regularly, we would prefer via our bank account (tax-deductible and no fees) or via GitHub Sponsors as the fees are lower than PayPal.
+For regular donations, we prefer a bank transfer (tax-deductible, no fees) or GitHub Sponsors, as its fees are lower than PayPal's.
 
 We thank all the external contributors who contributed code and reviewed Pull Requests and helped to make JabRef a better tool.
 
