@@ -95,6 +95,7 @@ For fetchers that support it, you can now also provide your own API key.
 ### Git Collaboration and PostgreSQL Shared Libraries
 
 The new [built-in Git workflows](https://docs.jabref.org/collaborative-work/git-integration) offer semantic diffs, commit-and-push and automatic Git actions for collaboration.
+If you write in Overleaf, you can push your library to GitHub and [let Overleaf fetch it from there](https://blog.jabref.org/2025/12/04/overleaf-support/).
 
 ![Git commit dialog in JabRef](../img/git-commit-dialog.png)
 
