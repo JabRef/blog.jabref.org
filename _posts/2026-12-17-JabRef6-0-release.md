@@ -43,8 +43,7 @@ This was implemented during a [GSoC project](https://blog.jabref.org/tags/gsoc/)
 
 ### Cite-as-you-write (CAYW)
 
-Many users asked for [support for cite-as-you-write](https://blog.jabref.org/2025/07/25/cayw-endpoint/) while working in a text editor:
-One can search for a reference while working in the text editor.
+Many users asked for [cite-as-you-write](https://blog.jabref.org/2025/07/25/cayw-endpoint/): searching for a reference and inserting it without leaving the text editor.
 This was implemented during a [GSoC project](https://blog.jabref.org/tags/gsoc/).
 
 ### Redesigned Entry Editor, Welcome Tab, and Themes
