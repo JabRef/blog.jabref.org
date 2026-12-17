@@ -10,31 +10,31 @@ After more than two years of development, we are very proud to finally announce 
 Blood, sweat and tears were shed to make JabRef a vastly better tool and to provide you with a more enjoyable experience.
 
 The release took this long because we changed a lot under the hood and wanted all subsystems to be stable first. 
-Besides coding, we mentored contributors in their [GSoC projects](https://blog.jabref.org/tags/gsoc/), which led to many of the features below, and taught software engineering practices to newcomers in a real-world open-source project. 
+Besides coding, we mentored contributors in their [GSoC projects](https://blog.jabref.org/tags/gsoc/) (which led to many of the features below) and taught software engineering practices to newcomers in a real-world open-source project. 
 Some bugs required fixes in third-party libraries, including JavaFX, which powers JabRef's UI.
 We are thankful to the community providing and maintaining these libraries.
 
 ## Release Highlights
 
-JabRef 6.0 is split into four components: the graphical user interface (GUI), the [command-line tool JabKit](#command-line-jabkit), a [language server](#language-server-vs-code-plugin) for editors such as VS Code, and an [HTTP server](#http-server-cite-as-you-write-cayw), which enables cite-as-you-write.
+JabRef 6.0 is split into four components: the graphical user interface (GUI), the [command-line tool JabKit](#command-line-jabkit), a [language server](#language-server-vs-code-plugin) for editors such as VS Code and an [HTTP server](#http-server-cite-as-you-write-cayw), which enables cite-as-you-write.
 Most of the following highlights are about the GUI; the other three components are described [at the end](#beyond-the-gui).
 
-### Redesigned Entry Editor, Welcome Tab, and Themes
+### Redesigned Entry Editor, Welcome Tab and Themes
 
 JabRef 6.0 starts with a new Welcome tab.
 The Welcome tab was a [GSoC project in 2025](https://blog.jabref.org/2025/08/14/walkthrough-and-welcome-tab/) and offers an introduction and a walkthrough to explore some of JabRef's features as well as quick access to specific preferences.
 
 ![JabRef welcome tab](../img/welcome-tab.png)
 
-The entry editor has been redesigned, and we reworked the theming.
+The entry editor has been redesigned and we reworked the theming.
 JabRef 5 already offered a light and a dark theme as well as custom CSS files; JabRef 6.0 additionally ships [community themes](https://themes.jabref.org/) such as Nord and Everforest, which you can select directly in the preferences.
-The color scheme (light, dark, or following the system) is now chosen separately from the theme.
+The color scheme (light, dark or following the system) is now chosen separately from the theme.
 In the preferences you will also find a new switch for taller or compact rows in the main table.
 Creating your own theme has become easier, too: a custom CSS file is now applied on top of the selected theme, so it only needs to contain what you want to change.
 
 ![Theme selection in JabRef preferences](../img/themeSelectionJabRef60Beta.png)
 
-The new "Main" tab of the entry editor shows the fields, files, identifiers, comments, and metadata of an entry in a single scrollable list.
+The new "Main" tab of the entry editor shows the fields, files, identifiers, comments and metadata of an entry in a single scrollable list.
 Optional fields can be added with one click.
 
 ![The redesigned entry editor's Main tab in JabRef](../img/mainTableTheme.png)
@@ -42,12 +42,12 @@ Optional fields can be added with one click.
 ### Faster Search and Smoother Work with Large Libraries
 
 This release brings several performance improvements, especially for those who have large libraries and many groups. 
-These performance improvements also include faster full-text indexing, as well as switching libraries.
+These performance improvements also include faster full-text indexing as well as switching libraries.
 The search can now also match LaTeX-encoded characters and their Unicode equivalents.
 
-### LibreOffice: CSL and BibTeX Styles, and Zotero Compatibility
+### LibreOffice: CSL and BibTeX Styles and Zotero Compatibility
 
-The biggest new feature is the [support for CSL styles](https://blog.jabref.org/2024/08/26/GSoC-CSL/), including custom styles, and BibTeX `.bst` styles for citations and bibliographies when working with LibreOffice. 
+The biggest new feature is the [support for CSL styles](https://blog.jabref.org/2024/08/26/GSoC-CSL/) (including custom styles) and BibTeX `.bst` styles for citations and bibliographies when working with LibreOffice. 
 Additionally, JabRef now allows [working with Zotero-compatible citations](https://blog.jabref.org/2026/08/15/Improved-LibreOffice-Intergration/) and importing cited entries from documents without the need to reinsert citations.
 
 ![Selecting a citation style in LibreOffice](../img/style.gif)
@@ -67,7 +67,7 @@ The OCR feature was also developed as part of [a GSoC project](https://blog.jabr
 
 ![Performing OCR on a PDF](../img/performing-ocr.gif)
 
-If you import a PDF, the new metadata extraction for ISBN, DOI, and other identifiers improves the chances of turning PDFs into bibliographic entries.
+If you import a PDF, the new metadata extraction for ISBN, DOI and other identifiers improves the chances of turning PDFs into bibliographic entries.
 
 ### Citation Relations and Literature Discovery
 
@@ -83,12 +83,12 @@ You can now use catalog-specific native queries in systematic literature reviews
 
 ![Setting a native PubMed query for a systematic literature review](../img/slrNativeQuery.png){: width="500" }
 
-Over the years we also added new fetchers, such as OpenAlex, Europe PMC, BASE, the German National Bibliography, and BibSonomy.
+Over the years we also added new fetchers, such as OpenAlex, Europe PMC, BASE, the German National Bibliography and BibSonomy.
 You can now also provide an API key for a fetcher.
 
 ### Git Collaboration and PostgreSQL Shared Libraries
 
-The new [built-in Git workflows](https://docs.jabref.org/collaborative-work/git-integration) offer semantic diffs, commit-and-push, and automatic Git actions for collaboration.
+The new [built-in Git workflows](https://docs.jabref.org/collaborative-work/git-integration) offer semantic diffs, commit-and-push and automatic Git actions for collaboration.
 
 ![Git commit dialog in JabRef](../img/git-commit-dialog.png)
 
@@ -96,7 +96,7 @@ In terms of collaboration, we also improved the PostgreSQL shared-library synchr
 
 ![Connecting to a PostgreSQL shared database in JabRef](../img/shareddb.png)
 
-We removed support for MySQL, MariaDB, and Oracle shared databases, because only PostgreSQL offers live synchronization between all connected users.
+We removed support for MySQL, MariaDB and Oracle shared databases because only PostgreSQL offers live synchronization between all connected users.
 
 ### New Import and Export Options, Including Typst's Hayagriva
 
@@ -116,7 +116,7 @@ Improved integrity checks and more control over journal abbreviation lists help 
 #### Command Line: JabKit
 
 JabRef now ships [`jabkit`](https://docs.jabref.org/jabkit), which offers much of JabRef's functionality on the CLI.
-Examples are converting DOI to BibTeX, getting cited and citing works (useful for snowballing), extracting references from a PDF, and checking integrity of a library.
+Examples are converting DOI to BibTeX, getting cited and citing works (useful for snowballing), extracting references from a PDF and checking integrity of a library.
 
 We are also working on [Agent Skills](https://github.com/JabRef/jabref/tree/main/skills) offering these features to agents.
 
@@ -148,7 +148,7 @@ We recommend upgrading from 5.15 to 6.0.
 Please back up your library and your preferences first.
 A subset of users might be affected by the following changes:
 
-- **Shared Database:** shared SQL libraries now require PostgreSQL; support for MySQL, MariaDB, and Oracle has been removed.
+- **Shared Database:** shared SQL libraries now require PostgreSQL; support for MySQL, MariaDB and Oracle has been removed.
 - **Custom citation-key and file-name patterns** use simplified escaping rules.
 - **Search groups** use an updated query syntax, which is equivalent to the v6 version of [searching within the library](https://docs.jabref.org/finding-sorting-and-cleaning-entries/search); JabRef offers to convert existing groups when opening older libraries.
 - **Passwords** are now stored in a more secure way and use the system's keychain/keyring when available. Existing passwords are automatically migrated. At the present time, users on a Debian-based system might have to manually install a keychain or keyring.
