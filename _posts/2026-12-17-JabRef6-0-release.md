@@ -48,7 +48,8 @@ If you enable the experimental PostgreSQL-based search in the preferences, the s
 ### LibreOffice: CSL and BibTeX Styles and Zotero Compatibility
 
 The biggest new feature for working with LibreOffice is the [support for CSL styles](https://blog.jabref.org/2024/08/26/GSoC-CSL/) (including custom styles) and BibTeX `.bst` styles for citations and bibliographies. 
-Additionally, JabRef now allows [working with Zotero-compatible citations](https://blog.jabref.org/2026/08/15/Improved-LibreOffice-Intergration/) and importing cited entries from documents without the need to reinsert citations.
+Additionally, JabRef now allows [working with Zotero-compatible citations](https://blog.jabref.org/2026/08/15/Improved-LibreOffice-Intergration/) and importing the cited entries from such documents.
+Furthermore, you can now switch the citation style without reinserting your citations.
 
 ![Selecting a citation style in LibreOffice](../img/style.gif)
 
