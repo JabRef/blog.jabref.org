@@ -197,3 +197,5 @@ The following contributors helped between 6.0-beta.2 and 6.0; the posts on the [
 ## Download
 
 Download [6.0 from GitHub](https://github.com/JabRef/jabref/releases/tag/v6.0). 
+
+Happy citing! 🎄
