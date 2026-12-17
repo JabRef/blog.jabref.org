@@ -88,7 +88,7 @@ You can now also provide an API key for a fetcher.
 
 ### Git Collaboration and PostgreSQL Shared Libraries
 
-The new built-in Git workflows offer semantic diffs, commit-and-push, and automatic Git actions for collaboration.
+The new [built-in Git workflows](https://docs.jabref.org/collaborative-work/git-integration) offer semantic diffs, commit-and-push, and automatic Git actions for collaboration.
 
 ![Git commit dialog in JabRef](../img/git-commit-dialog.png)
 
