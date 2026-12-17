@@ -55,7 +55,7 @@ Additionally, JabRef now allows [working with Zotero-compatible citations](https
 ### AI Chat and Summaries for Linked PDFs
 
 JabRef 6.0 includes the [AI features](https://blog.jabref.org/2024/08/21/AI-chatting/) introduced in the alpha versions: you can chat with your papers and generate summaries from linked PDFs.
-For this, you can either choose an online AI provider or run the models locally with Ollama or GPT4All.
+For this, you can either choose an online AI provider or run the models locally, for example with Ollama.
 
 ![AI chat with a linked paper](../img/AiChat.png)
 
