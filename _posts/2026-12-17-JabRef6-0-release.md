@@ -38,7 +38,7 @@ This can lead to merge conflicts.
 ### VS Code Plugin
 
 JabRef is available as [VS Code plugin](https://marketplace.visualstudio.com/items?itemName=jabref.jabref-4-vscode) (Also available at [Open VSX](https://open-vsx.org/extension/JabRef/jabref-4-vscode)).
-It is using JabRef as language server, either directly talking to the GUI or using a separate server component running in the background.
+It uses JabRef as a language server: it talks either to the running GUI or to a separate server in the background.
 This was implemented during a [GSoC project](https://blog.jabref.org/tags/gsoc/).
 
 ### Cite-as-you-write (CAYW)
