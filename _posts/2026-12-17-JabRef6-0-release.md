@@ -106,7 +106,7 @@ Before importing, you can now also review and edit discovered entries before add
 ### Systematic Literature Reviews and New Fetcher
 
 During this summer two students improved the JabRef experience for systematic literature reviews.
-You can now use catalog-specific native queries in systematic literature reviews, for example some Medline/Pubmed only supported query format.
+You can now use catalog-specific native queries in systematic literature reviews, for instance, queries in the PubMed syntax.
 
 ![Setting a catalog-specific query for a systematic literature review](../img/SLRDialog.png)
 
