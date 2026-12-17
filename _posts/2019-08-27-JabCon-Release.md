@@ -3,7 +3,7 @@ title: JabCon 2019 & JabRef 5.0 Alpha release
 tags: [release, jabcon]
 ---
 Last weekend the annual [JabCon](https://jabcon.jabref.org/) took place in Stuttgart, Germany, where the majority of the JabRef developers met in person and worked together to improve JabRef and discuss the roadmap for future releases.
-This year's JabCon was special as our Google Sumemr of Code student David also was able to attend. If you regulary [read our blog](https://blog.jabref.org/#august-06-2019-%E2%80%93-google-summer-of-code-2019-latex-citations-tab), you will have already seen some previews of the LaTeX-Citation-Search feature he developed.
+This year's JabCon was special as our Google Sumemr of Code student David also was able to attend. If you regularly [read our blog](https://blog.jabref.org/#august-06-2019-%E2%80%93-google-summer-of-code-2019-latex-citations-tab), you will have already seen some previews of the LaTeX-Citation-Search feature he developed.
 At the JabCon, we were finally able to release an alpha version of the upcoming JabRef 5.0 after more than one year of hard work! ❤️ 🎆
 
 The major change is the new user interface, and our primary focus was on reducing the number of bugs to make JabRef 5.0 more stable.
@@ -17,7 +17,7 @@ Some highlights of the things we fixed and implemented in the new release:
 - We restructured the menu items to be more consistent.
 - We finished the migration to Java 11. All further versions now require a Java 11 installation. For Windows, the Java 11 version is now included in the installer.
 - We added a 'LaTeX citations' tab to the entry editor, to search for citations to the active entry in the LaTeX file directory. It can be disabled in the preferences dialog.
-- We improved the process of renaming and moving files in the entry editor. A new feature is the possibility to copy a single file or mutliple files of selected entries to a new folder.
+- We improved the process of renaming and moving files in the entry editor. A new feature is the possibility to copy a single file or multiple files of selected entries to a new folder.
 - We added the ability to use negation in export filter layouts.
 - We use https for fetching from most online bibliographic database.
 
