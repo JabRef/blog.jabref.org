@@ -110,7 +110,7 @@ You can now use catalog-specific native queries in systematic literature reviews
 
 ![Setting a catalog-specific query for a systematic literature review](../img/SLRDialog.png)
 Over the years we also added new fetchers, such as OpenAlex, Europe PMC, BASE, the German National Bibliography, and BibSonomy.
-Besides these open-access features, we added support for providing an API key for a fetcher.
+You can now also provide an API key for a fetcher.
 
 ### Git Collaboration and PostgreSQL Shared Libraries
 
