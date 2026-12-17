@@ -130,8 +130,8 @@ For exporting, we now have the options to support publication lists as Markdown 
 
 ### Bibliography Consistency Checks and Data Quality
 
-- Check consistency across entries, optionally focusing on references cited in a LaTeX `.aux` file and fields used by a `.bst` style.
-- Improved integrity checks and more control over journal abbreviation lists help keep libraries tidy.
+JabRef can now check the consistency across entries, optionally focusing on references cited in a LaTeX `.aux` file and fields used by a `.bst` style.
+Improved integrity checks and more control over journal abbreviation lists help keep libraries tidy.
 
 ![Bibliography consistency check results](../img/consistencycheck_results.png)
 
