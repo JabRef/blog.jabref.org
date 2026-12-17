@@ -104,7 +104,7 @@ However, we removed support for MySQL, MariaDB and Oracle shared databases due t
 
 JabRef now supports importing and exporting bibliographies in [Hayagriva](https://github.com/typst/hayagriva/blob/main/docs/file-format.md), the YAML format of Typst.
 Thanks to the partnership with [CiteDrive](https://citedrive.com/), you can also import your references from CiteDrive and export them to it.
-Furthermore, you can now export publication lists as Markdown and all entry fields to CSV.
+Furthermore, you can now export publication lists as Markdown and the standard BibTeX fields to CSV.
 
 ### Bibliography Consistency Checks and Data Quality
 
