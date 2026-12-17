@@ -81,7 +81,7 @@ You can now also review and edit discovered entries before adding them to your l
 During this summer two students improved the JabRef experience for systematic literature reviews.
 You can now use catalog-specific native queries in systematic literature reviews, for instance, queries in the PubMed syntax.
 
-![Setting a catalog-specific query for a systematic literature review](../img/SLRDialog.png)
+![Setting a native PubMed query for a systematic literature review](../img/slrNativeQuery.png)
 
 Over the years we also added new fetchers, such as OpenAlex, Europe PMC, BASE, the German National Bibliography, and BibSonomy.
 You can now also provide an API key for a fetcher.
