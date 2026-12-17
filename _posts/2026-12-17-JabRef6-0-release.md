@@ -81,8 +81,7 @@ These changes are the result of two [GSoC projects](https://blog.jabref.org/tags
 
 ### AI Chat and Summaries for Linked PDFs
 
-Since JabRef 6.0's alpha versions you can already use the [new AI features](https://blog.jabref.org/2024/08/21/AI-chatting/) as well:
-JabRef allows you to chat with your papers and generate summaries from linked PDFs.
+JabRef 6.0 includes the [AI features](https://blog.jabref.org/2024/08/21/AI-chatting/) introduced in the alpha versions: you can chat with your papers and generate summaries from linked PDFs.
 You can choose an online AI provider or run models locally with Ollama or GPT4All.
 
 ![AI chat with a linked paper](../img/AiChat.png)
