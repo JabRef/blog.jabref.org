@@ -126,7 +126,7 @@ In short: PostgreSQL offers live synchronization between all connected users, wh
 
 ### New Import and Export Options, Including Typst's Hayagriva
 
-Typst is the new kid on the block, and JabRef  supports importing and exporting bibliographies in Typst's Hayagriva YAML format
+Typst is the new kid on the block, and JabRef  supports importing and exporting bibliographies in Typst's [Hayagriva YAML format](https://github.com/typst/hayagriva/blob/main/docs/file-format.md).
 Thanks to the partnership with [CiteDrive](https://citedrive.com/), JabRef now provides import and export of your references from and to CiteDrive.
 For exporting, we now have the options to support publication lists as Markdown or export all entry fields to CSV.
 
