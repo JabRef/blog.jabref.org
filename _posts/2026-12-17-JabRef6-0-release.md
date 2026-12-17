@@ -16,34 +16,6 @@ We are thankful to the community providing and maintaining these libraries.
 
 ## Release Highlights
 
-### JabRef as CLI tool: JabKit
-
-JabRef now ships [`jabkit`](https://docs.jabref.org/jabkit), which offers much of JabRef's functionality on the CLI.
-Examples are converting DOI to BibTeX, getting cited and citing works (useful for snowballing), extracting references from a PDF, and checking integrity of a library.
-
-We are also working on [Agent Skills](https://github.com/JabRef/jabref/tree/main/skills) offering these features to agents.
-
-#### JabRef in GitHub Actions
-
-When using [GitHub for LaTeX compilation](https://doi.org/10.47397/tb/45-2/tb140peischl-pipeline), one can also use JabKit to check for consistency using [jabref-action](https://github.com/JabRef/jabref-action).
-
-#### JabRef as Git merge driver
-
-When collaborating, people update BibTeX files in parallel.
-Sometimes, they re-sort entries.
-Git merges line by line and does not know about BibTeX entries.
-This can lead to merge conflicts.
-[JabRef offers a Git merge driver](https://docs.jabref.org/collaborative-work/git-merge-driver), which can be used by Git to merge BibTeX files when merging branches.
-
-### VS Code Plugin
-
-JabRef is available as [VS Code plugin](https://marketplace.visualstudio.com/items?itemName=jabref.jabref-4-vscode) (Also available at [Open VSX](https://open-vsx.org/extension/JabRef/jabref-4-vscode)).
-It uses JabRef as a language server: it talks either to the running GUI or to a separate server in the background.
-
-### Cite-as-you-write (CAYW)
-
-Many users asked for [cite-as-you-write](https://blog.jabref.org/2025/07/25/cayw-endpoint/): searching for a reference and inserting it without leaving the text editor.
-
 ### Redesigned Entry Editor, Welcome Tab, and Themes
 
 JabRef 6.0 starts with a new Welcome tab.
@@ -134,6 +106,36 @@ JabRef can now check the consistency across entries, optionally focusing on refe
 Improved integrity checks and more control over journal abbreviation lists help keep libraries tidy.
 
 ![Bibliography consistency check results](../img/consistencycheck_results.png)
+
+### Beyond the GUI
+
+#### Command Line: JabKit
+
+JabRef now ships [`jabkit`](https://docs.jabref.org/jabkit), which offers much of JabRef's functionality on the CLI.
+Examples are converting DOI to BibTeX, getting cited and citing works (useful for snowballing), extracting references from a PDF, and checking integrity of a library.
+
+We are also working on [Agent Skills](https://github.com/JabRef/jabref/tree/main/skills) offering these features to agents.
+
+##### JabRef in GitHub Actions
+
+When using [GitHub for LaTeX compilation](https://doi.org/10.47397/tb/45-2/tb140peischl-pipeline), one can also use JabKit to check for consistency using [jabref-action](https://github.com/JabRef/jabref-action).
+
+##### JabRef as Git merge driver
+
+When collaborating, people update BibTeX files in parallel.
+Sometimes, they re-sort entries.
+Git merges line by line and does not know about BibTeX entries.
+This can lead to merge conflicts.
+[JabRef offers a Git merge driver](https://docs.jabref.org/collaborative-work/git-merge-driver), which can be used by Git to merge BibTeX files when merging branches.
+
+#### Language Server: VS Code Plugin
+
+JabRef is available as [VS Code plugin](https://marketplace.visualstudio.com/items?itemName=jabref.jabref-4-vscode) (Also available at [Open VSX](https://open-vsx.org/extension/JabRef/jabref-4-vscode)).
+It uses JabRef as a language server: it talks either to the running GUI or to a separate server in the background.
+
+#### HTTP Server: Cite-as-you-write (CAYW)
+
+Many users asked for [cite-as-you-write](https://blog.jabref.org/2025/07/25/cayw-endpoint/): searching for a reference and inserting it without leaving the text editor.
 
 ## Breaking Changes
 
