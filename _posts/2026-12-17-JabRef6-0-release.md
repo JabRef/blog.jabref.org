@@ -60,7 +60,8 @@ Our new theme system now makes it even easier to create a brand-new theme withou
 
 ![Theme selection in JabRef preferences](../img/themeSelectionJabRef60Beta.png)
 
-The entry editor has been redesigned to provide a more intuitive and user-friendly experience. You can now easily add, edit, and delete entries, as well as manage associated files and identifiers.
+The new "Main" tab of the entry editor shows the fields, files, identifiers, comments, and metadata of an entry in a single scrollable list.
+Optional fields can be added with one click.
 
 ![The redesigned entry editor's Main tab in JabRef](../img/mainTableTheme.png)
 
