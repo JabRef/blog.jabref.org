@@ -1,181 +1,205 @@
 ---
-title: ❄️🎄 JabRef 6.0 Release 🎄❄️
+title: "JabRef 6.0: Ready to unwrap 🎁"
 tags: [release]
 date: 2026-12-17
 ---
 
-Happy holidays from the JabRef team! We have an early Christmas present for you: JabRef 6.0! 
+JabRef 6.0 is here! 🎉
 
-After more than two years of development, we are very proud to finally announce this release, which is a very special one to us. 
-Blood, sweat and tears were shed to make JabRef a vastly better tool and to provide you with a more enjoyable experience.
+Happy holidays from the JabRef team!
+After more than two years of development, we have an early Christmas present for you, and we are very proud of it.
 
-The release took this long because we changed a lot under the hood and wanted all subsystems to be stable first. 
-Besides coding, we mentored contributors in their [GSoC projects](https://blog.jabref.org/tags/gsoc/) (which led to many of the features below) and taught software engineering practices to newcomers in a real-world open-source project. 
-In addition, some bugs required fixes in third-party libraries, including JavaFX, which powers JabRef's UI.
-We are therefore thankful to the community providing and maintaining these libraries.
+If you only have time to unwrap three things, start with these:
 
-## Release Highlights
+- 🔍 [Scanned PDFs become searchable](#search-and-question-your-pdfs-even-the-scanned-ones), and you can chat with your papers.
+- 🤝 [You and your Zotero-using co-authors](#write-in-libreoffice-with-co-authors-who-use-zotero) can cite in the same LibreOffice document.
+- 🔀 [Git support that understands BibTeX](#share-a-library-without-fighting-merge-conflicts) helps you to work on a library together.
 
-JabRef 6.0 is split into four components: the graphical user interface (GUI), the [command-line tool JabKit](#command-line-jabkit), a [language server](#language-server-vs-code-plugin) for editors such as VS Code and an [HTTP server](#http-server-cite-as-you-write-cayw), which enables cite-as-you-write.
-Most of the following highlights are about the GUI; the other three components are described [at the end](#beyond-the-gui).
+There's more: [a fresh look](#feel-at-home-from-the-first-start), [new ways to discover papers](#find-the-papers-you-did-not-know-about), [a check for inconsistent entries](#spot-inconsistent-entries-before-your-reviewers-do) and [JabRef in your text editor, terminal and CI](#use-jabref-without-leaving-your-editor).
 
-### Redesigned Entry Editor, Welcome Tab and Themes
+This release took a while because we changed a lot under the hood and wanted everything to be stable first.
+Some bugs even had to be fixed in third-party libraries such as JavaFX, which powers JabRef's UI.
+Thank you to everyone who maintains them!
 
-The first thing you will notice when you start JabRef 6.0 is the new Welcome tab.
-It was a [GSoC project in 2025](https://blog.jabref.org/2025/08/14/walkthrough-and-welcome-tab/) and offers an introduction and a walkthrough to explore some of JabRef's features as well as quick access to specific preferences.
+We also spent that time mentoring newcomers to open source.
+Many of the features below started as [Google Summer of Code (GSoC) projects](https://blog.jabref.org/tags/gsoc/), and you will meet the people behind them along the way. ❤️
 
-![JabRef welcome tab](../img/welcome-tab.png)
+Coming from JabRef 5?
+Please read [what to know before upgrading](#before-you-upgrade) first.
+Then [download JabRef 6.0](#download) and enjoy the release!
 
-Another thing you will notice is the reworked theming.
-While JabRef 5 already offered a light and a dark theme as well as custom CSS files, JabRef 6.0 additionally ships [community themes](https://themes.jabref.org/) such as Nord and Everforest, which you can select directly in the preferences.
-Moreover, you can now choose the color scheme (light, dark or following the system) independently of the theme.
-Creating your own theme has become easier, too: a custom CSS file is now applied on top of the selected theme and therefore only needs to contain what you want to change.
-Besides the themes, the preferences also offer a new switch for taller or compact rows in the main table.
+*The JabRef team*
 
-![Theme selection in JabRef preferences](../img/themeSelectionJabRef60Beta.png)
+## Feel at home from the first start
 
-We also redesigned the entry editor: its new "Main" tab shows the fields, files, identifiers, comments and metadata of an entry in a single scrollable list.
-If you need further optional fields, you can add them with one click.
+A new reference manager can be a lot to take in.
+JabRef now greets you with a Welcome tab: open a library, change the most common settings with a few clicks or let a walkthrough show you step by step how to link PDFs or create groups.
 
-![The redesigned entry editor's Main tab in JabRef](../img/mainTableTheme.png)
+![The Welcome tab with recent libraries, quick settings and walkthroughs](../img/welcome-tab.png)
 
-### One Dialog for New Entries
+Once your library is open, you no longer have to hunt for a field across several tabs.
+The new "Main" tab of the entry editor shows the fields, files, identifiers, comments and metadata of an entry in a single scrollable list.
+Is an optional field missing?
+Add it with one click.
 
-JabRef now has a single dialog for [creating entries](https://docs.jabref.org/collect): you can enter an identifier, a URL, a [plain-text citation](https://docs.jabref.org/collect/newentryfromplaintext) or BibTeX source.
-If your clipboard contains a DOI, an ISBN or an arXiv ID, JabRef recognizes it and fills it in.
+![The Main tab of the entry editor, with buttons for adding further fields below the existing ones](../img/mainTableTheme.png)
 
-### Faster Search and Smoother Work with Large Libraries
+Adding papers is simpler, too.
+There is now one dialog for [new entries](https://docs.jabref.org/collect), whether you have an identifier, a URL, a [plain-text citation](https://docs.jabref.org/collect/newentryfromplaintext) or BibTeX source.
+Copy a DOI, an ISBN or an arXiv ID before you open it, and JabRef has already filled it in.
 
-This release brings several performance improvements, especially for those who have large libraries and many groups. 
-For instance, full-text indexing and switching between libraries are now faster.
-If you enable the experimental PostgreSQL-based search in the preferences, the search also matches LaTeX-encoded characters and their Unicode equivalents.
+And if you spend your days in JabRef, it should look the way you like.
+Pick one of the [community themes](https://themes.jabref.org/), such as Nord or Everforest, directly in the preferences, and choose separately whether JabRef is light, dark or follows your system.
+For your own theme, you only write the CSS that differs from the selected theme.
+You can also switch between taller and compact rows in the main table.
 
-### LibreOffice: CSL and BibTeX Styles and Zotero Compatibility
+![The theme selection in the preferences, with a dark and a light preview](../img/themeSelectionJabRef60Beta.png)
 
-The biggest new feature for working with LibreOffice is the [support for CSL styles](https://blog.jabref.org/2024/08/26/GSoC-CSL/) (including custom styles) and BibTeX `.bst` styles for citations and bibliographies. 
-Additionally, JabRef now allows [working with Zotero-compatible citations](https://blog.jabref.org/2026/08/15/Improved-LibreOffice-Intergration/) and importing the cited entries from such documents.
-Furthermore, you can now switch the citation style without reinserting your citations.
+Thanks, [Yubo Cao](https://github.com/yubo-cao), for [the Welcome tab and the walkthroughs](https://blog.jabref.org/2025/08/14/walkthrough-and-welcome-tab/)!
 
-![Selecting a citation style in LibreOffice](../img/style.gif)
+## Search and question your PDFs, even the scanned ones
 
-### AI Chat and Summaries for Linked PDFs
+You know the sentence is in that old article, but the search finds nothing, because the PDF is just a stack of scanned images.
+JabRef can now extract the text with [external OCR tools](https://docs.jabref.org/advanced/ocr) such as Tesseract or Docling.
+After that, the full-text search finds it.
 
-JabRef 6.0 includes the [AI features](https://blog.jabref.org/2024/08/21/AI-chatting/) introduced in the alpha versions: you can chat with your papers and generate summaries from linked PDFs.
-For this, you can either choose an online AI provider or run the models locally, for example with Ollama.
+![Running OCR on a linked PDF](../img/performing-ocr.gif)
 
-![AI chat with a linked paper](../img/AiChat.png)
+Sometimes you don't know the words to search for.
+In that case, ask: in the AI chat, you can put questions to a paper, for example which metrics the authors used for their evaluation.
+JabRef can also generate a summary of a linked PDF.
+You choose whether to use an online AI provider or to run the models locally, for example with Ollama.
 
-### OCR and Improved PDF Import
+![The AI chat answering which metrics the authors of a paper used](../img/AiChat.png)
 
-As a researcher, you might sometimes encounter PDFs that are scanned or otherwise not fully searchable. 
-In this case, JabRef can now help you extract the text using [external OCR tools](https://docs.jabref.org/advanced/ocr) such as Tesseract or Docling and make it available for full-text search.
-Like the Welcome tab, the OCR feature was developed as part of [a GSoC project](https://blog.jabref.org/2026/08/09/OCR-integration-in-JabRef/).
+Two more things help when you work with PDFs:
 
-![Performing OCR on a PDF](../img/performing-ocr.gif)
+- **Jump from an annotation to the page.** You highlighted something months ago and now need the context. Double-click the annotation in JabRef, and your PDF reader opens at that spot.
+- **Turn PDFs into entries.** JabRef is now better at recognizing the ISBN, DOI and other identifiers in a PDF, which increases the chances of getting a proper entry when you import it.
 
-We also improved the PDF import itself: the new metadata extraction for ISBN, DOI and other identifiers increases the chances of turning PDFs into bibliographic entries.
+Thanks, [Zeyad Abdelfattah](https://github.com/ZiadAbdElFatah), for [the OCR integration](https://blog.jabref.org/2026/08/09/OCR-integration-in-JabRef/) and [Ruslan](https://github.com/InAnYan) for [the AI features](https://blog.jabref.org/2024/08/21/AI-chatting/)!
 
-### Citation Relations and Literature Discovery
+## Write in LibreOffice with co-authors who use Zotero
 
-The redesigned Citations tab now supports OpenAlex and OpenCitations, allowing you to explore cited and citing works of a paper. 
-If you discover an interesting paper this way, you can now review and edit its entry before adding it to your library.
+You use JabRef, your co-author uses Zotero and the paper is a LibreOffice document.
+Until now, one of you had to switch.
+With the new Zotero compatibility mode, both tools can read each other's citations, and you can import the cited entries from such a document into your library.
 
-![Reviewing an entry before adding it](../img/reviewEntry.png)
+The next journal wants a different citation style?
+Select it, and JabRef updates your citations without you having to insert them again.
+You can now choose from CSL styles, including your own, and BibTeX `.bst` styles.
 
-### Systematic Literature Reviews and New Fetchers
+![Selecting a citation style for a LibreOffice document](../img/style.gif)
 
-This summer, two students improved the JabRef experience for systematic literature reviews.
-As a result, you can now use [catalog-specific native queries](https://blog.jabref.org/2026/08/01/systematic-literature-reviews-in-jabref/), for instance, queries in the PubMed syntax.
+Thanks, [Subhramit Basu](https://github.com/subhramit), for [the CSL support](https://blog.jabref.org/2024/08/26/GSoC-CSL/) and [Hancong Zhang](https://github.com/pluto-han) for [the Zotero compatibility](https://blog.jabref.org/2026/08/15/Improved-LibreOffice-Intergration/)!
+
+## Find the papers you did not know about
+
+One good paper usually leads to the next.
+The redesigned "Citations" tab shows which works a paper cites and which works cite it, now also with data from OpenAlex and OpenCitations.
+When something interesting turns up, you can review and edit the entry before it goes into your library.
+
+![Reviewing the first of five entries before adding them to the library](../img/reviewEntry.png)
+
+If you are working on a systematic literature review, you need more control.
+A general query is always a compromise between catalogs, so you can now give each catalog its own [native query](https://blog.jabref.org/2026/08/01/systematic-literature-reviews-in-jabref/).
+For instance, PubMed gets a query in PubMed syntax, while the other catalogs still use your general one.
 
 ![Setting a native PubMed query for a systematic literature review](../img/slrNativeQuery-500px.png)
 
-Over the years, we also added new fetchers, such as OpenAlex, Europe PMC, BASE, the German National Bibliography and BibSonomy.
-For fetchers that support it, you can now also provide your own API key.
+There are also more places to search: new fetchers include OpenAlex, Europe PMC, BASE, the German National Bibliography and BibSonomy.
+For fetchers that support it, you can provide your own API key.
 
-### Git Collaboration and PostgreSQL Shared Libraries
+Thanks, [Faneesh Juneja](https://github.com/faneeshh) and [Loay Tarek](https://github.com/LoayTarek5), for the improved literature reviews!
 
-The new [built-in Git workflows](https://docs.jabref.org/collaborative-work/git-integration) offer semantic diffs, commit-and-push and automatic Git actions for collaboration.
-If you write in Overleaf, you can push your library to GitHub and [let Overleaf fetch it from there](https://blog.jabref.org/2025/12/04/overleaf-support/).
+## Share a library without fighting merge conflicts
 
-![Git commit dialog in JabRef](../img/git-commit-dialog.png)
+Two people add papers to the same `.bib` file, one of them also re-sorts it and Git reports a conflict.
+Git compares lines and knows nothing about BibTeX entries.
+JabRef does: its new [Git integration](https://docs.jabref.org/collaborative-work/git-integration) merges entry by entry, and if two changes really contradict each other, you decide field by field.
 
-Alternatively, you can collaborate using a shared PostgreSQL database.
-For this, we improved the synchronization and reworked how database connections are handled and stored.
+You don't need the command line for this.
+You can see what changed in your library, commit and push in one go or let JabRef commit, pull and push automatically.
 
-![Connecting to a PostgreSQL shared database in JabRef](../img/shareddb.png)
+![The Git menu and the commit dialog](../img/git-commit-dialog.png)
 
-However, we removed support for MySQL, MariaDB and Oracle shared databases because only PostgreSQL offers live synchronization between all connected users.
+Do you write in Overleaf?
+Push your library to GitHub and [let Overleaf fetch it from there](https://blog.jabref.org/2025/12/04/overleaf-support/).
+And if you merge branches outside of JabRef, our [Git merge driver](https://docs.jabref.org/collaborative-work/git-merge-driver) brings the same understanding of BibTeX to Git itself.
 
-### New Import and Export Options, Including Typst's Hayagriva
+If your group prefers a database, you can share a library via PostgreSQL.
+We improved the synchronization and reworked how connections are handled and stored.
 
-JabRef now supports importing and exporting bibliographies in [Hayagriva](https://github.com/typst/hayagriva/blob/main/docs/file-format.md), the YAML format of Typst.
-Thanks to the partnership with [CiteDrive](https://citedrive.com/), you can also import your references from CiteDrive and export them to it.
-Furthermore, you can now export publication lists as Markdown and the standard BibTeX fields to CSV.
+![Connecting to a shared PostgreSQL database](../img/shareddb.png)
 
-### Bibliography Consistency Checks and Data Quality
+Thanks, [Wanling](https://github.com/wanling0000), for [bringing Git to JabRef](https://blog.jabref.org/2025/11/11/introducing-git-integration-in-jabref/)!
 
-JabRef can now [check the consistency across entries](https://docs.jabref.org/finding-sorting-and-cleaning-entries/checkconsistency), optionally focusing on references cited in a LaTeX `.aux` file and fields used by a `.bst` style.
-In addition, improved integrity checks and more control over journal abbreviation lists help keep libraries tidy.
+## Spot inconsistent entries before your reviewers do
 
-![Bibliography consistency check results](../img/consistencycheck_results.png)
+The deadline is close, and half of your articles have page numbers while the other half don't.
+The new [consistency check](https://docs.jabref.org/finding-sorting-and-cleaning-entries/checkconsistency) compares entries of the same type and lists those whose fields differ from the rest.
 
-### More Improvements
+![The results of the consistency check, listed by entry type](../img/consistencycheck_results.png)
 
-Almost everything in JabRef can now be used with the keyboard, and you can [customize the shortcuts](https://docs.jabref.org/setup/customkeybindings).
-For books, JabRef can [show the cover](https://blog.jabref.org/2026/02/22/JabRef6-0-alpha5/), and for conference papers, it can look up the [ICORE ranking](https://portal.core.edu.au/).
-Moreover, groups can be created automatically [by date](https://docs.jabref.org/finding-sorting-and-cleaning-entries/groups#using-the-publication-date) or entry type, and linked files can be [renamed automatically](https://docs.jabref.org/finding-sorting-and-cleaning-entries/filelinks#filename-format-and-file-directory-pattern) when an entry changes.
-JabRef is now also available for Linux on ARM64.
+You don't have to clean up your whole library for one paper.
+Give JabRef the `.aux` file of your LaTeX document to check only the references you cite, and a `.bst` style to check only the fields that this style uses.
+Improved integrity checks and more control over the journal abbreviation lists help with the rest.
 
-### Beyond the GUI
+Thanks, [Priyanshu Gupta](https://github.com/priyanshu16095), for [the consistency check window](https://blog.jabref.org/2025/03/08/Consistency-Check/)!
 
-#### Command Line: JabKit
+## Use JabRef without leaving your editor
 
-JabRef now ships [`jabkit`](https://docs.jabref.org/jabkit), which offers much of JabRef's functionality on the CLI.
-For example, it supports converting DOIs to BibTeX, getting cited and citing works (useful for snowballing), extracting references from a PDF and checking the integrity of a library.
+You are in the middle of a sentence and need a citation.
+With [cite-as-you-write](https://blog.jabref.org/2025/07/25/cayw-endpoint/), you search your library and insert the reference without leaving your text editor.
+To use it, turn on JabRef's HTTP server in the preferences.
 
-We are also working on [Agent Skills](https://github.com/JabRef/jabref/tree/main/skills) offering these features to agents.
+![Searching for entries about health from within TeXstudio](../img/cayw-search.png)
 
-##### JabRef in GitHub Actions
+JabRef now also works in other places:
 
-If you use [GitHub for LaTeX compilation](https://doi.org/10.47397/tb/45-2/tb140peischl-pipeline), you can also let JabKit check the consistency of your library with [jabref-action](https://github.com/JabRef/jabref-action).
+- **In VS Code:** the JabRef plugin, available in the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=jabref.jabref-4-vscode) and at [Open VSX](https://open-vsx.org/extension/JabRef/jabref-4-vscode), connects VS Code to JabRef's language server, either in the running GUI or as a separate server in the background.
+- **On the command line:** [JabKit](https://docs.jabref.org/jabkit) converts DOIs to BibTeX, gets cited and citing works, extracts references from a PDF and checks the integrity of a library.
+- **In GitHub Actions:** if you [compile your LaTeX documents on GitHub](https://doi.org/10.47397/tb/45-2/tb140peischl-pipeline), [jabref-action](https://github.com/JabRef/jabref-action) checks the consistency of your library as well.
+- **In AI agents:** we are working on [Agent Skills](https://github.com/JabRef/jabref/tree/main/skills) that offer JabKit's features to agents.
 
-##### JabRef as Git merge driver
+Thanks, [Philip](https://github.com/palukku), for cite-as-you-write!
 
-When collaborating, people update BibTeX files in parallel and sometimes even re-sort the entries.
-Since Git merges line by line and does not know about BibTeX entries, this can lead to merge conflicts.
-Therefore, [JabRef offers a Git merge driver](https://docs.jabref.org/collaborative-work/git-merge-driver), which Git can use to merge BibTeX files when merging branches.
+## Also new
 
-#### Language Server: VS Code Plugin
+Large libraries with many groups feel faster, especially when you switch between them or index full texts.
+With the experimental PostgreSQL-based search, a search also matches LaTeX-encoded characters and their Unicode equivalents.
+Typst users can import and export [Hayagriva](https://github.com/typst/hayagriva/blob/main/docs/file-format.md) files.
+Thanks to our partnership with [CiteDrive](https://citedrive.com/), you can exchange references with it in both directions, and publication lists can be exported as Markdown and the standard BibTeX fields to CSV.
+Almost everything now works with the keyboard, and you can [customize the shortcuts](https://docs.jabref.org/setup/customkeybindings).
+Books can [show their cover](https://blog.jabref.org/2026/02/22/JabRef6-0-alpha5/), and conference papers their [ICORE ranking](https://portal.core.edu.au/).
+Groups can be created automatically [by date](https://docs.jabref.org/finding-sorting-and-cleaning-entries/groups#using-the-publication-date) or entry type, and linked files can be [renamed automatically](https://docs.jabref.org/finding-sorting-and-cleaning-entries/filelinks#filename-format-and-file-directory-pattern) when an entry changes.
+Last but not least, JabRef is now available for Linux on ARM64. 🐧
 
-JabRef is available as a [VS Code plugin](https://marketplace.visualstudio.com/items?itemName=jabref.jabref-4-vscode) (also available at [Open VSX](https://open-vsx.org/extension/JabRef/jabref-4-vscode)).
-It uses JabRef as a language server: it talks either to the running GUI or to a separate server in the background.
+Of course, there is a lot more in this release.
+The [changelog](https://github.com/JabRef/jabref/blob/v6.0/CHANGELOG.md) has all the details.
 
-#### HTTP Server: Cite-as-you-write (CAYW)
+## Before you upgrade
 
-Many users asked for [cite-as-you-write](https://blog.jabref.org/2025/07/25/cayw-endpoint/): searching for a reference and inserting it without leaving the text editor.
-JabRef's HTTP server now makes this possible; you can turn it on in the preferences.
+We recommend upgrading from 5.15 to 6.0. **Please back up your library and your preferences first**, because some of the following changes might affect you:
 
-## Breaking Changes
+- **You share a library via MySQL, MariaDB or Oracle.** Shared databases now require PostgreSQL because only PostgreSQL offers live synchronization between all connected users.
+- **You use custom patterns for [citation keys](https://docs.jabref.org/setup/citationkeypatterns) or file names.** The escaping rules are simpler now, so please check your patterns.
+- **You use search groups.** They now use the same query syntax as the [search within the library](https://docs.jabref.org/finding-sorting-and-cleaning-entries/search). When you open an older library, JabRef offers to convert your groups.
+- **You saved passwords in JabRef.** They are now stored in a more secure way and use your system's keychain or keyring when available. JabRef migrates existing passwords automatically. On Debian-based systems, you might have to install a keyring manually.
+- **You wrote your own theme.** The `-jr-*` color variables have been replaced by `-color-*` variables, so CSS files written for JabRef 5 need to be adapted. You can find updated versions of the community themes at [themes.jabref.org](https://themes.jabref.org/).
+- **You call JabRef from scripts.** Commands that don't need the GUI have moved to JabKit, and we redesigned the command-line interfaces to be more [human-first](https://clig.dev/#human-first-design).
 
-We recommend upgrading from 5.15 to 6.0.
-However, please back up your library and your preferences first because some users might be affected by the following changes:
+## Thank you!
 
-- **Shared Database:** shared SQL libraries now require PostgreSQL; support for MySQL, MariaDB and Oracle has been removed.
-- **Custom [citation-key](https://docs.jabref.org/setup/citationkeypatterns) and file-name patterns** use simplified escaping rules.
-- **Search groups** use an updated query syntax, which is equivalent to the v6 version of [searching within the library](https://docs.jabref.org/finding-sorting-and-cleaning-entries/search); JabRef offers to convert existing groups when opening older libraries.
-- **Passwords** are now stored in a more secure way and use the system's keychain/keyring when available. Existing passwords are automatically migrated. At the present time, users on a Debian-based system might have to manually install a keychain or keyring.
-- **Custom themes:** the `-jr-*` color variables have been replaced by `-color-*` variables; custom CSS files written for JabRef 5 therefore need to be adapted. [themes.jabref.org](https://themes.jabref.org/) offers updated versions of the community themes.
-- **Reworked CLI:** Due to the split to JabGui (for the graphical user interface) and JabKit (for the CLI), commands not requiring the GUI are moved to JabKit. Moreover, the CLIs have been redesigned to be more [human-first](https://clig.dev/#human-first-design).
+Thank you to everyone who tested the latest snapshots and gave feedback. ❤️
+You made this release better.
 
-## Special Thanks
+Thank you to our [donors](https://donations.jabref.org) and the members of JabRef e.V.
+You support our work and made it possible for many JabRef developers to attend JabCon.
+If you would like to donate regularly, we prefer a bank transfer (tax-deductible, no fees) or GitHub Sponsors, as its fees are lower than PayPal's.
 
-We want to thank all the users who are constantly testing the latest snapshots and providing feedback!
-Furthermore, we would like to thank our [donors](https://donations.jabref.org) and JabRef e.V. members who made it possible for many JabRef developers to attend JabCon and to support our work.
-For regular donations, we prefer a bank transfer (tax-deductible, no fees) or GitHub Sponsors, as its fees are lower than PayPal's.
-
-We thank all the external contributors who contributed code and reviewed Pull Requests and helped to make JabRef a better tool.
-
-The following contributors helped between 6.0-beta.2 and 6.0; the posts on the [earlier 6.0 releases](https://blog.jabref.org/tags/release/) list everyone else.
+And thank you to everyone who contributed code and reviewed pull requests!
+The following people helped between 6.0-beta.2 and 6.0; the posts on the [earlier 6.0 releases](https://blog.jabref.org/tags/release/) list everyone else.
 
 |  |  |  |  |
 | --  | --  | --  | --  |
@@ -196,4 +220,6 @@ The following contributors helped between 6.0-beta.2 and 6.0; the posts on the [
 
 ## Download
 
-Download [6.0 from GitHub](https://github.com/JabRef/jabref/releases/tag/v6.0). 
+[Get JabRef 6.0 from GitHub](https://github.com/JabRef/jabref/releases/tag/v6.0), and tell us in the [forum](https://discourse.jabref.org/) what you think.
+
+Happy citing! 🎄
