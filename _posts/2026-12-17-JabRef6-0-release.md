@@ -10,8 +10,7 @@ After more than two years of development, we are very proud to finally announce 
 Blood, sweat and tears were shed to make JabRef a vastly better tool and to provide you with a more enjoyable experience.
 
 The release took this long because we changed a lot under the hood and wanted all subsystems to be stable first. 
-During the development, we did not only spend time with coding but also on mentoring and supporting contributors in their GSoC projects. 
-In addition, we strongly believe in the power of open-source collaboration and community involvement and are therefore happy to be able to teach software engineering practices to newcomers in a real-world open source project. 
+Besides coding, we mentored contributors in their GSoC projects and taught software engineering practices to newcomers in a real-world open-source project. 
 Beyond the teaching, as usual, we added features, encountered bugs, fixed them. Some of these bugs required fixes in third party libraries. This also included fixes in the JavaFX framework that powers the UI of JabRef.
 We are thankful to the community providing and maintaining these libraries.
 
