@@ -1,0 +1,17 @@
+[files]
+extend-exclude = [
+    # git submodule
+    "assets/lib/",
+    # German
+    "_tabs/datenschutz.md",
+    "_tabs/impressum.md",
+]
+
+[default.extend-words]
+# Names of contributors
+abd = "abd"
+villegas = "villegas"
+
+[default.extend-identifiers]
+# Part of the URL of a published post
+Intergration = "Intergration"

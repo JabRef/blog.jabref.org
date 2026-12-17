@@ -26,7 +26,7 @@ This is how it works:
 
 !['LaTeX Citations' tab](https://user-images.githubusercontent.com/12954316/62509787-d68a0a80-b80c-11e9-84f5-f894f965dc9e.gif)
 
-### An improved back-end
+### An improved backend
 
 - Optimized parsing performance.
 - Non-existent nested files are skipped.

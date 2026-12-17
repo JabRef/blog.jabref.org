@@ -35,14 +35,14 @@ Any feedback is more than welcome!
 At first, we have spent some time improving the definition of the project.
 During this time I was familiarizing myself with the community and setting up the code environment, while completing the following tasks:
 
-- First meetings with the mentors, which included: initial introduction, code walk-through, discussion and prioritization of the use cases and thinking about the implementation.
+- First meetings with the mentors, which included: initial introduction, code walkthrough, discussion and prioritization of the use cases and thinking about the implementation.
 - Working on [small GitHub issues](https://github.com/JabRef/jabref/issues?q=is:issue+is:open+label:%22good+first+issue%22) and getting in touch with the community.
 - Creation of a [forum thread](https://discourse.jabref.org/t/project-latex-integration-please-give-us-your-feedback/1660) in which to ask users about the project while proposing some use cases and prototypes in order to get feedback and discuss further.
 - After that, defining the design details properly with the help of mentors.
 
 ## May 27, 2019 – Jun 02, 2019 (First week of coding)
 
-After thinking about some design and implementation details, I have been coding the back-end of the TEX parser tool.
+After thinking about some design and implementation details, I have been coding the backend of the TEX parser tool.
 The tool reads each file line by line, parses and analyzes them and detects different citation formats.
 On top of that, I have been preparing some tests for these classes.
 
