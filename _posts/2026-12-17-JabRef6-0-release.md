@@ -161,7 +161,7 @@ We recommend upgrading from 5.15 to 6.0.
 However, please back up your library and your preferences first because some users might be affected by the following changes:
 
 - **Shared Database:** shared SQL libraries now require PostgreSQL; support for MySQL, MariaDB and Oracle has been removed.
-- **Custom citation-key and file-name patterns** use simplified escaping rules.
+- **Custom [citation-key](https://docs.jabref.org/setup/citationkeypatterns) and file-name patterns** use simplified escaping rules.
 - **Search groups** use an updated query syntax, which is equivalent to the v6 version of [searching within the library](https://docs.jabref.org/finding-sorting-and-cleaning-entries/search); JabRef offers to convert existing groups when opening older libraries.
 - **Passwords** are now stored in a more secure way and use the system's keychain/keyring when available. Existing passwords are automatically migrated. At the present time, users on a Debian-based system might have to manually install a keychain or keyring.
 - **Custom themes:** the `-jr-*` color variables have been replaced by `-color-*` variables; custom CSS files written for JabRef 5 therefore need to be adapted. [themes.jabref.org](https://themes.jabref.org/) offers updated versions of the community themes.
