@@ -68,7 +68,7 @@ For this, you can either choose an online AI provider or run the models locally,
 ### OCR and Improved PDF Import
 
 As a researcher, you might sometimes encounter PDFs that are scanned or otherwise not fully searchable. 
-In this case, JabRef can now help you extract the text using external OCR tools and make it available for full-text search.
+In this case, JabRef can now help you extract the text using [external OCR tools](https://docs.jabref.org/advanced/ocr) such as Tesseract or Docling and make it available for full-text search.
 Like the Welcome tab, the OCR feature was developed as part of [a GSoC project](https://blog.jabref.org/2026/08/09/OCR-integration-in-JabRef/).
 
 ![Performing OCR on a PDF](../img/performing-ocr.gif)
