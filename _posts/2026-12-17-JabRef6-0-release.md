@@ -43,7 +43,7 @@ If you need further optional fields, you can add them with one click.
 
 This release brings several performance improvements, especially for those who have large libraries and many groups. 
 For instance, full-text indexing and switching between libraries are now faster.
-In addition, the search can now match LaTeX-encoded characters and their Unicode equivalents.
+If you enable the experimental PostgreSQL-based search in the preferences, the search also matches LaTeX-encoded characters and their Unicode equivalents.
 
 ### LibreOffice: CSL and BibTeX Styles and Zotero Compatibility
 
