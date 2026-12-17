@@ -119,7 +119,7 @@ The new built-in Git workflows offer semantic diffs, commit-and-push, and automa
 
 ![Git commit dialog in JabRef](../img/git-commit-dialog.png)
 
-In terms of collaboration, we also improved the PostgreSQL shared-library synchronization and added a revamped handling and storing of database connections.
+In terms of collaboration, we also improved the PostgreSQL shared-library synchronization and reworked how database connections are handled and stored.
 
 ![Connecting to a PostgreSQL shared database in JabRef](../img/shareddb.png)
 
