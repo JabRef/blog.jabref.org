@@ -1,5 +1,5 @@
 ---
-title: "JabRef 6.0: Ready to unwrap 🎁"
+title: "🎁 JabRef 6.0: Ready to unwrap 🎁"
 tags: [release]
 date: 2026-12-17
 ---
