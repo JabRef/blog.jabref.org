@@ -140,7 +140,9 @@ For exporting, we now have the options to support publication lists as Markdown 
 
 ## Breaking Changes
 
-To upgrade from 5.15 to 6.0 is possible and recommended. To rule out any unexpected surprises, please create a backup of your library file and your preferences, before you do so. A subset of users might be affected by the following changes:
+We recommend upgrading from 5.15 to 6.0.
+Please back up your library and your preferences first.
+A subset of users might be affected by the following changes:
 
 - **Shared Database:** shared SQL libraries now require PostgreSQL; support for MySQL, MariaDB, and Oracle has been removed.
 - **Custom citation-key and file-name patterns** use simplified escaping rules.
