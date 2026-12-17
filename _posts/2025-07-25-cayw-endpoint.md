@@ -18,7 +18,7 @@ To enable the HTTP server, go to `File` → `Preferences` → `General` and unde
 ## Connecting TeXstudio to the CAYW endpoint
 
 In the following example, we use [TeXstudio](https://www.texstudio.org/).
-Other editors are posible - read on at the [documentation on the cayw feature](https://docs.jabref.org/cite/cite-as-you-write).
+Other editors are possible - read on at the [documentation on the cayw feature](https://docs.jabref.org/cite/cite-as-you-write).
 
 Open TeXstudio. Go to `Macros` → `Edit Macros`. Set a `Name` and a `Trigger` for the macro.
 After that you have to set the Type to `Script` and paste the following code into the `Script` field:
@@ -49,4 +49,4 @@ Your opinion is highly appreciated: Please show up in our [Feedback forum](https
 
 We are working on becoming fully compatible with the CAYW Endpoint of [Better BibTeX for Zotero](https://retorque.re/zotero-better-bibtex/citing/cayw/index.html).
 For instance other formats such as pandoc or MultiMarkdown are [on the roadmap](https://github.com/palukku/jabref/issues/13).
-During GSoC, all bugs and concrete feature requests are tracked at [a seperate issue tracker](https://github.com/palukku/jabref/issues?q=sort%3Aupdated-desc%20is%3Aissue%20is%3Aopen%20label%3A%22component%3A%20cite-as-you-write%22).
+During GSoC, all bugs and concrete feature requests are tracked at [a separate issue tracker](https://github.com/palukku/jabref/issues?q=sort%3Aupdated-desc%20is%3Aissue%20is%3Aopen%20label%3A%22component%3A%20cite-as-you-write%22).

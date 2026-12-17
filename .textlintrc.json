@@ -1,0 +1,23 @@
+{
+  "rules": {
+    "terminology": {
+      "defaultTerms": true,
+      "exclude": [
+        "AVA",
+        "OS X",
+        "Mac ?OS",
+        "V[ -]?S[ -]?Code",
+        "build system(s)?",
+        "CLI tool(s)?",
+        "repo\\b",
+        "bug[- ]fix(es)?",
+        "copy[- ]past(e|ed|ing)?",
+        "e[- ]mail(s)?",
+        "file[- ]name(s)?",
+        "lock[- ]file(s)?",
+        "regexp?(s)?",
+        "web[- ]?site(s)?"
+      ]
+    }
+  }
+}

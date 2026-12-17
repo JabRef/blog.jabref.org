@@ -38,5 +38,5 @@ In case you get errors regarding `Gemfile.lock`, just delete `Gemfile.lock` and 
    1. `cd assets/lib`
    2. `git pull`
    3. `cd ../..`
-3. git commit and PR creation
+3. Git commit and PR creation
 4. In case build fails because of missing assets, roll back the assets to the commit matching the release version of the theme.

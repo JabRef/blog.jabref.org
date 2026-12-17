@@ -25,7 +25,7 @@ The [hacktoberfest-contributor-overview-generator](https://github.com/JabRef/hac
 It generates the above statistics and a `csv` file, which was manually analyzed with Excel, especially the sorting and [Subtotal feature](https://superuser.com/a/405569/138868).
 
 We enjoyed [#hacktoberfest](https://twitter.com/search?q=%23hacktoberfest) and are currently sending out gifts.
-Not all users have public email adresses, so we wait for them to show up.
+Not all users have public email addresses, so we wait for them to show up.
 
 For next year, we will probably adjust the rules, since some contributions were quite minor and probably have been done using the GitHub web interface without cloning any repository.
 We currently think of requiring at least 100 lines of code for a sticker and 1000 lines of code for a T-Shirt;

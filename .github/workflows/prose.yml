@@ -1,0 +1,25 @@
+name: "Check prose"
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  typos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: crate-ci/typos@530a344fe896d73d3051f14d9985d10463c95fba # v1.53.0
+
+  textlint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check terminology
+        run: >
+          npx --yes --package textlint@16.1.4 --package textlint-rule-terminology@5.2.16
+          textlint --format github "*.md" "_posts/*.md" "_tabs/*.md"
