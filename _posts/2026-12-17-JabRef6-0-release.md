@@ -122,7 +122,7 @@ In addition, improved integrity checks and more control over journal abbreviatio
 ### More Improvements
 
 Almost everything in JabRef can now be used with the keyboard, and you can [customize the shortcuts](https://docs.jabref.org/setup/customkeybindings).
-For books, JabRef can [show the cover](https://blog.jabref.org/2026/02/22/JabRef6-0-alpha5/), and for conference papers, it can look up the ICORE ranking.
+For books, JabRef can [show the cover](https://blog.jabref.org/2026/02/22/JabRef6-0-alpha5/), and for conference papers, it can look up the [ICORE ranking](https://portal.core.edu.au/).
 Moreover, groups can be created automatically [by date](https://docs.jabref.org/finding-sorting-and-cleaning-entries/groups#using-the-publication-date) or entry type, and linked files can be [renamed automatically](https://docs.jabref.org/finding-sorting-and-cleaning-entries/filelinks#filename-format-and-file-directory-pattern) when an entry changes.
 JabRef is now also available for Linux on ARM64.
 
