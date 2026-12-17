@@ -16,6 +16,9 @@ We are thankful to the community providing and maintaining these libraries.
 
 ## Release Highlights
 
+JabRef 6.0 is split into four components: the graphical user interface (GUI), the [command-line tool JabKit](#command-line-jabkit), a [language server](#language-server-vs-code-plugin) for editors such as VS Code, and an [HTTP server](#http-server-cite-as-you-write-cayw), which enables cite-as-you-write.
+Most of the following highlights are about the GUI; the other three components are described [at the end](#beyond-the-gui).
+
 ### Redesigned Entry Editor, Welcome Tab, and Themes
 
 JabRef 6.0 starts with a new Welcome tab.
@@ -136,6 +139,7 @@ It uses JabRef as a language server: it talks either to the running GUI or to a 
 #### HTTP Server: Cite-as-you-write (CAYW)
 
 Many users asked for [cite-as-you-write](https://blog.jabref.org/2025/07/25/cayw-endpoint/): searching for a reference and inserting it without leaving the text editor.
+JabRef's HTTP server enables this; it can be turned on in the preferences.
 
 ## Breaking Changes
 
