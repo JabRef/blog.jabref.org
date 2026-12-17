@@ -11,7 +11,7 @@ Blood, sweat and tears were shed to make JabRef a vastly better tool and to prov
 
 The release took this long because we changed a lot under the hood and wanted all subsystems to be stable first. 
 Besides coding, we mentored contributors in their GSoC projects and taught software engineering practices to newcomers in a real-world open-source project. 
-Beyond the teaching, as usual, we added features, encountered bugs, fixed them. Some of these bugs required fixes in third party libraries. This also included fixes in the JavaFX framework that powers the UI of JabRef.
+Some bugs required fixes in third-party libraries, including JavaFX, which powers JabRef's UI.
 We are thankful to the community providing and maintaining these libraries.
 
 ## Release Highlights
