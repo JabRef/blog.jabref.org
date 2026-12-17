@@ -72,7 +72,7 @@ If you import a PDF, the new metadata extraction for ISBN, DOI, and other identi
 ### Citation Relations and Literature Discovery
 
 The redesigned Citations tab now supports OpenAlex and OpenCitations, allowing you to explore cited and citing works of a paper. 
-Before importing, you can now also review and edit discovered entries before adding them to your library.
+You can now also review and edit discovered entries before adding them to your library.
 
 ![Reviewing an entry before adding it](../img/reviewEntry.png)
 
