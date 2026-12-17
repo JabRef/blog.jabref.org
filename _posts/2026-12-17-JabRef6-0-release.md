@@ -109,6 +109,7 @@ During this summer two students improved the JabRef experience for systematic li
 You can now use catalog-specific native queries in systematic literature reviews, for example some Medline/Pubmed only supported query format.
 
 ![Setting a catalog-specific query for a systematic literature review](../img/SLRDialog.png)
+
 Over the years we also added new fetchers, such as OpenAlex, Europe PMC, BASE, the German National Bibliography, and BibSonomy.
 You can now also provide an API key for a fetcher.
 
@@ -116,7 +117,8 @@ You can now also provide an API key for a fetcher.
 
 The new built-in Git workflows offer semantic diffs, commit-and-push, and automatic Git actions for collaboration.
 
-![Git commit dialog in JabRef](../img/git-commit-dialog.png) 
+![Git commit dialog in JabRef](../img/git-commit-dialog.png)
+
 In terms of collaboration, we also improved the PostgreSQL shared-library synchronization and added a revamped handling and storing of database connections.
 
 ![Connecting to a PostgreSQL shared database in JabRef](../img/shareddb.png)
