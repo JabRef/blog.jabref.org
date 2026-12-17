@@ -26,10 +26,11 @@ The Welcome tab was a [GSoC project in 2025](https://blog.jabref.org/2025/08/14/
 
 ![JabRef welcome tab](../img/welcome-tab.png)
 
-The entry editor has been redesigned, and JabRef now offers [themes](https://themes.jabref.org/).
-You can now choose from a variety of themes and customize the appearance of JabRef to your liking, including dark and light modes.
+The entry editor has been redesigned, and we reworked the theming.
+JabRef 5 already offered a light and a dark theme as well as custom CSS files; JabRef 6.0 additionally ships [community themes](https://themes.jabref.org/) such as Nord and Everforest, which you can select directly in the preferences.
+The color scheme (light, dark, or following the system) is now chosen separately from the theme.
 In the preferences you will also find a new switch for taller or compact rows in the main table.
-Our new theme system now makes it even easier to create a brand-new theme without deep JavaFX or CSS knowledge.
+Creating your own theme has become easier, too: a custom CSS file is now applied on top of the selected theme, so it only needs to contain what you want to change.
 
 ![Theme selection in JabRef preferences](../img/themeSelectionJabRef60Beta.png)
 
