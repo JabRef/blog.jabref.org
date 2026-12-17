@@ -152,6 +152,7 @@ A subset of users might be affected by the following changes:
 - **Custom citation-key and file-name patterns** use simplified escaping rules.
 - **Search groups** use an updated query syntax, which is equivalent to the v6 version of [searching within the library](https://docs.jabref.org/finding-sorting-and-cleaning-entries/search); JabRef offers to convert existing groups when opening older libraries.
 - **Passwords** are now stored in a more secure way and use the system's keychain/keyring when available. Existing passwords are automatically migrated. At the present time, users on a Debian-based system might have to manually install a keychain or keyring.
+- **Custom themes:** the `-jr-*` color variables have been replaced by `-color-*` variables; custom CSS files written for JabRef 5 need to be adapted. [themes.jabref.org](https://themes.jabref.org/) offers updated versions of the community themes.
 - **Reworked CLI:** Due to the split to JabGui (for the graphical user interface) and JabKit (for the CLI), commands not requiring the GUI are moved to JabKit. Moreover, the CLIs have been redesigned to be more [human-first](https://clig.dev/#human-first-design).
 
 ## Special Thanks
