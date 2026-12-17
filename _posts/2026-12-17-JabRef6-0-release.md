@@ -48,12 +48,13 @@ This was implemented during a [GSoC project](https://blog.jabref.org/tags/gsoc/)
 
 ### Redesigned Entry Editor, Welcome Tab, and Themes
 
-The first thing you will notice if you start JabRef 6.0 is the new Welcome tab! 
+JabRef 6.0 starts with a new Welcome tab.
 The Welcome tab was a [GSoC project in 2025](https://blog.jabref.org/2025/08/14/walkthrough-and-welcome-tab/) and offers an introduction and a walkthrough to explore some of JabRef's features as well as quick access to specific preferences.
 
 ![JabRef welcome tab](../img/welcome-tab.png)
 
-Another thing you will notice is the redesigned entry editor and [themes](https://themes.jabref.org/). You can now choose from a variety of themes and customize the appearance of JabRef to your liking, including dark and light modes.
+The entry editor has been redesigned, and JabRef now offers [themes](https://themes.jabref.org/).
+You can now choose from a variety of themes and customize the appearance of JabRef to your liking, including dark and light modes.
 In the preferences you will also find a new switch for taller or compact rows in the maintable.
 Our new theme system now makes it even easier to create a brand-new theme without deep JavaFX or CSS knowledge.
 
