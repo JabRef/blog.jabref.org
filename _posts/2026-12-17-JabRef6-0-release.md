@@ -4,7 +4,7 @@ tags: [release]
 date: 2026-12-17
 ---
 
-Happy holiday from the JabRef team! We have an early Christmas present for you: JabRef 6.0! 
+Happy holidays from the JabRef team! We have an early Christmas present for you: JabRef 6.0! 
 
 After more than two years of development, we are very proud to finally announce this release, which is a very special one to us. 
 Blood, sweat and tears were shed to make JabRef a vastly better tool and to provide you with a more enjoyable experience.
@@ -19,12 +19,12 @@ We are thankful to the community providing and maintaining these libraries.
 
 ### JabRef as CLI tool: JabKit
 
-JabRef now ships [`jabkit`](https://docs.jabref.org/jabkit), which offers many functionality of JabRef on the CLI.
-Exmples are converting DOI to BibTeX, getting cited and citing works (useful for snowballing), extracting references from a PDF, and checking integrity of a library.
+JabRef now ships [`jabkit`](https://docs.jabref.org/jabkit), which offers much of JabRef's functionality on the CLI.
+Examples are converting DOI to BibTeX, getting cited and citing works (useful for snowballing), extracting references from a PDF, and checking integrity of a library.
 
 We are also working on [Agent Skills](https://github.com/JabRef/jabref/tree/main/skills) offering these features to agents.
 
-#### JabRef in GitHub actions
+#### JabRef in GitHub Actions
 
 When using [GitHub for LaTeX compilation](https://doi.org/10.47397/tb/45-2/tb140peischl-pipeline), one can also use JabKit to check for consistency using [jabref-action](https://github.com/JabRef/jabref-action).
 
@@ -33,12 +33,12 @@ When using [GitHub for LaTeX compilation](https://doi.org/10.47397/tb/45-2/tb140
 When collaborating, people update BibTeX files in parallel.
 Sometimes, they resort entries.
 Regular Git merges won't semantically merge changes, only changes in near-by lines.
-[JabRef offers a git merge driver](https://docs.jabref.org/collaborative-work/git-merge-driver), which can be used by Git to merge BibTeX files when merging branches.
+[JabRef offers a Git merge driver](https://docs.jabref.org/collaborative-work/git-merge-driver), which can be used by Git to merge BibTeX files when merging branches.
 
 ### VS Code Plugin
 
 JabRef is available as [VS Code plugin](https://marketplace.visualstudio.com/items?itemName=jabref.jabref-4-vscode) (Also available at [Open VSX](https://open-vsx.org/extension/JabRef/jabref-4-vscode)).
-It is using JabRef as language server, either directly talking to the GUI or using a seperate server component running in the background.
+It is using JabRef as language server, either directly talking to the GUI or using a separate server component running in the background.
 This was implemented during a [GSoC project](https://blog.jabref.org/tags/gsoc/).
 
 ### Cite-as-you-write (CAYW)
@@ -56,7 +56,7 @@ The Welcome tab was a [GSoC project in 2025](https://blog.jabref.org/2025/08/14/
 
 Another thing you will notice is the redesigned entry editor and [themes](https://themes.jabref.org/). You can now choose from a variety of themes and customize the appearance of JabRef to your liking, including dark and light modes.
 In the preferences you will also find a new switch for taller or compact rows in the maintable.
-Our new theme systems makes it now even easier to create a brand-new theme without deep JavaFX or CSS knowledge.
+Our new theme system now makes it even easier to create a brand-new theme without deep JavaFX or CSS knowledge.
 
 ![Theme selection in JabRef preferences](../img/themeSelectionJabRef60Beta.png)
 
@@ -110,7 +110,7 @@ You can now use catalog-specific native queries in systematic literature reviews
 
 ![Setting a catalog-specific query for a systematic literature review](../img/SLRDialog.png)
 Over the years we also added new fetchers, such as OpenAlex, Europe PMC, BASE, the German National Bibliography, and BibSonomy.
-Despite these OpenAccess features, we added support for providing an API key for a fetcher.
+Besides these open-access features, we added support for providing an API key for a fetcher.
 
 ### Git Collaboration and PostgreSQL Shared Libraries
 
