@@ -10,7 +10,7 @@ After more than two years of development, we are very proud to finally announce 
 Blood, sweat and tears were shed to make JabRef a vastly better tool and to provide you with a more enjoyable experience.
 
 The release took this long because we changed a lot under the hood and wanted all subsystems to be stable first. 
-Besides coding, we mentored contributors in their GSoC projects and taught software engineering practices to newcomers in a real-world open-source project. 
+Besides coding, we mentored contributors in their [GSoC projects](https://blog.jabref.org/tags/gsoc/), which led to many of the features below, and taught software engineering practices to newcomers in a real-world open-source project. 
 Some bugs required fixes in third-party libraries, including JavaFX, which powers JabRef's UI.
 We are thankful to the community providing and maintaining these libraries.
 
@@ -39,12 +39,10 @@ This can lead to merge conflicts.
 
 JabRef is available as [VS Code plugin](https://marketplace.visualstudio.com/items?itemName=jabref.jabref-4-vscode) (Also available at [Open VSX](https://open-vsx.org/extension/JabRef/jabref-4-vscode)).
 It uses JabRef as a language server: it talks either to the running GUI or to a separate server in the background.
-This was implemented during a [GSoC project](https://blog.jabref.org/tags/gsoc/).
 
 ### Cite-as-you-write (CAYW)
 
 Many users asked for [cite-as-you-write](https://blog.jabref.org/2025/07/25/cayw-endpoint/): searching for a reference and inserting it without leaving the text editor.
-This was implemented during a [GSoC project](https://blog.jabref.org/tags/gsoc/).
 
 ### Redesigned Entry Editor, Welcome Tab, and Themes
 
@@ -75,7 +73,6 @@ The search can now also match LaTeX-encoded characters and their Unicode equival
 
 The biggest new feature is the [support for CSL styles](https://blog.jabref.org/2024/08/26/GSoC-CSL/), including custom styles, and BibTeX `.bst` styles for citations and bibliographies when working with LibreOffice. 
 Additionally, JabRef now allows [working with Zotero-compatible citations](https://blog.jabref.org/2026/08/15/Improved-LibreOffice-Intergration/) and importing cited entries from documents without the need to reinsert citations.
-These changes are the result of two [GSoC projects](https://blog.jabref.org/tags/gsoc/).
 
 ![Selecting a citation style in LibreOffice](../img/style.gif)
 
