@@ -39,6 +39,11 @@ If you need further optional fields, you can add them with one click.
 
 ![The redesigned entry editor's Main tab in JabRef](../img/mainTableTheme.png)
 
+### One Dialog for New Entries
+
+JabRef now has a single dialog for [creating entries](https://docs.jabref.org/collect): you can enter an identifier, a URL, a [plain-text citation](https://docs.jabref.org/collect/newentryfromplaintext) or BibTeX source.
+If your clipboard contains a DOI, an ISBN or an arXiv ID, JabRef recognizes it and fills it in.
+
 ### Faster Search and Smoother Work with Large Libraries
 
 This release brings several performance improvements, especially for those who have large libraries and many groups. 
