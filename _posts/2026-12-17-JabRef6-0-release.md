@@ -150,7 +150,7 @@ To upgrade from 5.15 to 6.0 is possible and recommended. To rule out any unexpec
 ## Special Thanks
 
 We want to thank all the users who are constantly testing the latest snapshots and providing feedback!
-Furthermore, we would like to thank our [donators](https://donations.jabref.org) and JabRef e.V. members who made it possible for many JabRef developers to attend the conference and to support our work.
+Furthermore, we would like to thank our [donators](https://donations.jabref.org) and JabRef e.V. members who made it possible for many JabRef developers to attend JabCon and to support our work.
 In case you like to donate money regularly, we would prefer via our bank account (tax-deductible and no fees) or via GitHub Sponsors as the fees are lower than PayPal.
 
 We thank all the external contributors who contributed code and reviewed Pull Requests and helped to make JabRef a better tool.
