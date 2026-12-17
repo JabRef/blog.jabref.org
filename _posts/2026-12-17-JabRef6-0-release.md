@@ -66,7 +66,7 @@ Optional fields can be added with one click.
 ### Faster Search and Smoother Work with Large Libraries
 
 This release brings several performance improvements, especially for those who have large libraries and many groups. 
-These performance improvements also include faster full text indexing, as well as switching libraries.
+These performance improvements also include faster full-text indexing, as well as switching libraries.
 The search can now also match LaTeX-encoded characters and their Unicode equivalents.
 
 ### LibreOffice: CSL and BibTeX Styles, and Zotero Compatibility
