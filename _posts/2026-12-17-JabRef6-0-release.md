@@ -9,7 +9,7 @@ Happy holidays from the JabRef team! We have an early Christmas present for you:
 After more than two years of development, we are very proud to finally announce this release, which is a very special one to us. 
 Blood, sweat and tears were shed to make JabRef a vastly better tool and to provide you with a more enjoyable experience.
 
-You may ask: What took so long this time? The answer is simple: We changed a lot under the hood and wanted to make sure that there is stability in all JabRef subsystems before the release. 
+The release took this long because we changed a lot under the hood and wanted all subsystems to be stable first. 
 During the development, we did not only spend time with coding but also on mentoring and supporting contributors in their GSoC projects. 
 In addition, we strongly believe in the power of open-source collaboration and community involvement and are therefore happy to be able to teach software engineering practices to newcomers in a real-world open source project. 
 Beyond the teaching, as usual, we added features, encountered bugs, fixed them. Some of these bugs required fixes in third party libraries. This also included fixes in the JavaFX framework that powers the UI of JabRef.
