@@ -30,8 +30,9 @@ When using [GitHub for LaTeX compilation](https://doi.org/10.47397/tb/45-2/tb140
 #### JabRef as Git merge driver
 
 When collaborating, people update BibTeX files in parallel.
-Sometimes, they resort entries.
-Regular Git merges won't semantically merge changes, only changes in near-by lines.
+Sometimes, they re-sort entries.
+Git merges line by line and does not know about BibTeX entries.
+This can lead to merge conflicts.
 [JabRef offers a Git merge driver](https://docs.jabref.org/collaborative-work/git-merge-driver), which can be used by Git to merge BibTeX files when merging branches.
 
 ### VS Code Plugin
