@@ -98,7 +98,7 @@ For this, we improved the synchronization and reworked how database connections 
 
 ![Connecting to a PostgreSQL shared database in JabRef](../img/shareddb.png)
 
-However, we removed support for MySQL, MariaDB and Oracle shared databases due to the high maintenance effort.
+However, we removed support for MySQL, MariaDB and Oracle shared databases because only PostgreSQL offers live synchronization between all connected users.
 
 ### New Import and Export Options, Including Typst's Hayagriva
 
