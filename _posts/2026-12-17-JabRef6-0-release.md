@@ -55,7 +55,7 @@ The Welcome tab was a [GSoC project in 2025](https://blog.jabref.org/2025/08/14/
 
 The entry editor has been redesigned, and JabRef now offers [themes](https://themes.jabref.org/).
 You can now choose from a variety of themes and customize the appearance of JabRef to your liking, including dark and light modes.
-In the preferences you will also find a new switch for taller or compact rows in the maintable.
+In the preferences you will also find a new switch for taller or compact rows in the main table.
 Our new theme system now makes it even easier to create a brand-new theme without deep JavaFX or CSS knowledge.
 
 ![Theme selection in JabRef preferences](../img/themeSelectionJabRef60Beta.png)
@@ -103,7 +103,7 @@ Before importing, you can now also review and edit discovered entries before add
 
 ![Reviewing an entry before adding it](../img/reviewEntry.png)
 
-### Systematic Literature Reviews and New Fetcher
+### Systematic Literature Reviews and New Fetchers
 
 During this summer two students improved the JabRef experience for systematic literature reviews.
 You can now use catalog-specific native queries in systematic literature reviews, for instance, queries in the PubMed syntax.
@@ -147,13 +147,13 @@ A subset of users might be affected by the following changes:
 - **Shared Database:** shared SQL libraries now require PostgreSQL; support for MySQL, MariaDB, and Oracle has been removed.
 - **Custom citation-key and file-name patterns** use simplified escaping rules.
 - **Search groups** use an updated query syntax, which is equivalent to the v6 version of [searching within the library](https://docs.jabref.org/finding-sorting-and-cleaning-entries/search); JabRef offers to convert existing groups when opening older libraries.
-- **Passwords** are now stored in a more secure way and use the System's keychain/keyring when available. Existing passwords are automatically migrated. At the present time, users on a Debian based system might have to manually install a keychain or keyring.
+- **Passwords** are now stored in a more secure way and use the system's keychain/keyring when available. Existing passwords are automatically migrated. At the present time, users on a Debian-based system might have to manually install a keychain or keyring.
 - **Reworked CLI:** Due to the split to JabGui (for the graphical user interface) and JabKit (for the CLI), commands not requiring the GUI are moved to JabKit. Moreover, the CLIs have been redesigned to be more [human-first](https://clig.dev/#human-first-design).
 
 ## Special Thanks
 
 We want to thank all the users who are constantly testing the latest snapshots and providing feedback!
-Furthermore, we would like to thank our [donators](https://donations.jabref.org) and JabRef e.V. members who made it possible for many JabRef developers to attend JabCon and to support our work.
+Furthermore, we would like to thank our [donors](https://donations.jabref.org) and JabRef e.V. members who made it possible for many JabRef developers to attend JabCon and to support our work.
 For regular donations, we prefer a bank transfer (tax-deductible, no fees) or GitHub Sponsors, as its fees are lower than PayPal's.
 
 We thank all the external contributors who contributed code and reviewed Pull Requests and helped to make JabRef a better tool.
