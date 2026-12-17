@@ -20,7 +20,7 @@ Here's the problem we kept running into while building this. PubMed doesn't just
 
 So now you can give a catalog its own **native query**, right alongside your general one:
 
-![Setting a catalog-specific native query](../img/SLRDialog.png)
+![Setting a catalog-specific native query](../img/slrNativeQuery.png){: width="500" }
 
 Give PubMed the MeSH query above, and JabRef sends it through exactly as written, no translation. Every other catalog you've enabled still gets your general query. You only reach for this when you actually need it.
 
