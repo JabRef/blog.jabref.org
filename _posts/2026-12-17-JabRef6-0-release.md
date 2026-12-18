@@ -24,7 +24,7 @@ Most of the following highlights are about the GUI; the other three components a
 The first thing you will notice when you start JabRef 6.0 is the new Welcome tab.
 It was a [GSoC project in 2025](https://blog.jabref.org/2025/08/14/walkthrough-and-welcome-tab/) and offers an introduction and a walkthrough to explore some of JabRef's features as well as quick access to specific preferences.
 
-![JabRef welcome tab](../img/welcome-tab.png)
+![JabRef welcome tab](../img/Welcome-tab-v6.0-light.png)
 
 Another thing you will notice is the reworked theming.
 While JabRef 5 already offered a light and a dark theme as well as custom CSS files, JabRef 6.0 additionally ships [community themes](https://themes.jabref.org/) such as Nord and Everforest, which you can select directly in the preferences.
@@ -60,10 +60,9 @@ Furthermore, you can now switch the citation style without reinserting your cita
 
 ### AI Chat and Summaries for Linked PDFs
 
-JabRef 6.0 includes the [AI features](https://blog.jabref.org/2024/08/21/AI-chatting/) introduced in the alpha versions: you can chat with your papers and generate summaries from linked PDFs.
-For this, you can either choose an online AI provider or run the models locally, for example with Ollama.
+JabRef 6.0 includes the [AI features](https://blog.jabref.org/2024/08/21/AI-chatting/) introduced in the alpha versions: you can chat with your papers, generate summaries from linked PDFs or [interpret plain-text citations via LLM](https://docs.jabref.org/collect/newentryfromplaintext#llm). For this, you can either choose an online AI provider or run the models locally, for example with Ollama.
 
-![AI chat with a linked paper](../img/AiChat.png)
+![AI chat with multiple linked papers](../img/AI-Chat-with-Groups-v6.0-light.png)
 
 ### OCR and Improved PDF Import
 
